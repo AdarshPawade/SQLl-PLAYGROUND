@@ -133,7 +133,6 @@ function stopPolling() {
     pollTimer = null;
   }
 }
-
 loginForm.addEventListener('submit', async (e) => {
   e.preventDefault();
   loginError.classList.add('hidden');
