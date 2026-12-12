@@ -27,7 +27,6 @@ body {
 .hidden {
   display: none !important;
 }
-
 .auth-shell {
   min-height: 100vh;
   display: flex;
